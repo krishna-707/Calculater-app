@@ -1,0 +1,113 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Background */
+.container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: radial-gradient(circle at top, #0f172a, #020617);
+}
+
+/* Main card */
+.calculator {
+  display: flex;
+  gap: 25px;
+  padding: 25px;
+  border-radius: 20px;
+  backdrop-filter: blur(20px);
+  background: rgba(255,255,255,0.05);
+  box-shadow: 0 0 30px rgba(0,255,255,0.2);
+}
+
+/* Left side */
+.calc-main {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Title */
+.title {
+  color: #00ffff;
+  text-align: center;
+  margin-bottom: 15px;
+  font-size: 24px;
+  letter-spacing: 2px;
+  text-shadow: 0 0 10px #00ffff;
+}
+
+/* Display */
+.display {
+  width: 100%;
+  height: 60px;
+  font-size: 24px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  padding: 10px;
+  text-align: right;
+  background: #020617;
+  color: cyan;
+  border: none;
+}
+
+/* Buttons grid */
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 70px);
+  gap: 12px;
+}
+
+/* Buttons */
+button {
+  height: 60px;
+  border-radius: 12px;
+  border: none;
+  background: #020617;
+  color: white;
+  font-size: 18px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  transform: scale(1.05);
+  background: #0f172a;
+}
+
+/* Operators */
+.op {
+  color: cyan;
+}
+
+/* Equal */
+.equal {
+  background: cyan;
+  color: black;
+  font-weight: bold;
+}
+
+/* Clear */
+.clear {
+  background: #ff4d4d;
+}
+
+/* History panel */
+.history {
+  width: 200px;
+  max-height: 320px;
+  overflow-y: auto;
+  padding: 15px;
+  border-radius: 12px;
+  background: rgba(0,0,0,0.4);
+  color: cyan;
+  font-size: 14px;
+}
+
+.history h3 {
+  margin-top: 0;
+  text-align: center;
+  text-shadow: 0 0 8px cyan;
+}
